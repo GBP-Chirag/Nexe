@@ -1,7 +1,9 @@
-/*  This is the project form creator Chirag Balakrishna.
-    This project is licensed under GPLv3
-    Thats it ! Feel free to contribute !! Happy Journey 😀
-*/
+/* 
+ Creator : Chirag Balakrishna
+ Mail : chiragbalakrishna580@gmail.com
+ Version : 0.1.2
+ Date : 13-12-2026
+ License : GPL V3 */
 
 package main
 
